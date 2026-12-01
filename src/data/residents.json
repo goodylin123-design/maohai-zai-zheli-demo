@@ -1,0 +1,312 @@
+[
+  {
+    "id": "R-001",
+    "name": "王伯伯",
+    "age": 72,
+    "villageId": "V-01",
+    "pos": {
+      "x": 250,
+      "y": 180
+    },
+    "hasSmartphone": true,
+    "allergies": [],
+    "fears": [],
+    "mobility": "slow",
+    "experienceText": "以前養過狗，養了十幾年",
+    "preferenceText": "每天早上會去公園走走，想幫人家遛狗，有個伴也好；膝蓋不好，不能走太快",
+    "availability": [
+      {
+        "weekday": 0,
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "weekday": 1,
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "weekday": 2,
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "weekday": 3,
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "weekday": 4,
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "weekday": 5,
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "weekday": 6,
+        "start": "07:00",
+        "end": "08:00"
+      }
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    },
+    "openIncident": false
+  },
+  {
+    "id": "R-002",
+    "name": "林阿嬤",
+    "age": 78,
+    "villageId": "V-01",
+    "pos": {
+      "x": -300,
+      "y": 200
+    },
+    "hasSmartphone": true,
+    "allergies": [],
+    "fears": [],
+    "mobility": "slow",
+    "experienceText": "很喜歡狗，小時候家裡有養",
+    "preferenceText": "想帶狗去公園走走，慢慢走",
+    "availability": [
+      {
+        "weekday": 5,
+        "start": "14:00",
+        "end": "17:00"
+      },
+      {
+        "weekday": 6,
+        "start": "14:00",
+        "end": "17:00"
+      },
+      {
+        "weekday": 1,
+        "start": "15:00",
+        "end": "17:00"
+      },
+      {
+        "weekday": 2,
+        "start": "15:00",
+        "end": "17:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "17:00"
+      },
+      {
+        "weekday": 4,
+        "start": "15:00",
+        "end": "17:00"
+      }
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    },
+    "openIncident": false
+  },
+  {
+    "id": "R-003",
+    "name": "黃先生",
+    "age": 45,
+    "villageId": "V-01",
+    "pos": {
+      "x": 900,
+      "y": 400
+    },
+    "hasSmartphone": true,
+    "allergies": [],
+    "fears": [],
+    "mobility": "brisk",
+    "experienceText": "沒有養過狗",
+    "preferenceText": "下班後想運動，喜歡跑步",
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "weekday": 2,
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "weekday": 3,
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "weekday": 4,
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "weekday": 5,
+        "start": "19:30",
+        "end": "20:30"
+      }
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    },
+    "openIncident": false
+  },
+  {
+    "id": "R-005",
+    "name": "吳小姐",
+    "age": 30,
+    "villageId": "V-01",
+    "pos": {
+      "x": 150,
+      "y": -100
+    },
+    "hasSmartphone": true,
+    "allergies": [
+      "dog"
+    ],
+    "fears": [],
+    "mobility": "normal",
+    "experienceText": "養過貓",
+    "preferenceText": "想認識附近的毛孩",
+    "availability": [
+      {
+        "weekday": 0,
+        "start": "07:00",
+        "end": "09:00"
+      },
+      {
+        "weekday": 1,
+        "start": "07:00",
+        "end": "09:00"
+      },
+      {
+        "weekday": 2,
+        "start": "07:00",
+        "end": "09:00"
+      },
+      {
+        "weekday": 3,
+        "start": "07:00",
+        "end": "09:00"
+      },
+      {
+        "weekday": 4,
+        "start": "07:00",
+        "end": "09:00"
+      },
+      {
+        "weekday": 5,
+        "start": "07:00",
+        "end": "09:00"
+      },
+      {
+        "weekday": 6,
+        "start": "07:00",
+        "end": "09:00"
+      }
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    },
+    "openIncident": false
+  },
+  {
+    "id": "R-006",
+    "name": "小安",
+    "age": 10,
+    "villageId": "V-01",
+    "pos": {
+      "x": 100,
+      "y": 100
+    },
+    "hasSmartphone": true,
+    "allergies": [],
+    "fears": [],
+    "mobility": "normal",
+    "experienceText": "",
+    "preferenceText": "想跟狗狗玩",
+    "availability": [
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "12:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ],
+    "consent": {
+      "signed": false,
+      "identityVerified": false
+    },
+    "openIncident": false
+  },
+  {
+    "id": "R-017",
+    "name": "鄭先生",
+    "age": 52,
+    "villageId": "V-01",
+    "pos": {
+      "x": 650,
+      "y": -250
+    },
+    "hasSmartphone": true,
+    "allergies": [],
+    "fears": [],
+    "mobility": "normal",
+    "experienceText": "養過兩隻狗",
+    "preferenceText": "下午可以幫忙遛狗",
+    "availability": [
+      {
+        "weekday": 0,
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 1,
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    },
+    "openIncident": false
+  }
+]

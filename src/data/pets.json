@@ -1,0 +1,231 @@
+[
+  {
+    "id": "D-001",
+    "name": "毛毛",
+    "species": "dog",
+    "ageYears": 4,
+    "weightKg": 15,
+    "ownerId": "O-001",
+    "energy": "medium",
+    "temperamentText": "親人、精力中等，喜歡固定時間散步；怕雷聲與鞭炮，遇到其他狗會興奮暴衝，不喜歡被抱",
+    "constraints": [
+      {
+        "code": "avoid_other_dogs",
+        "sourceQuote": "遇到別的狗會很興奮、會暴衝"
+      },
+      {
+        "code": "no_carrying",
+        "sourceQuote": "不喜歡被抱"
+      },
+      {
+        "code": "noise_sensitive",
+        "sourceQuote": "很怕打雷跟鞭炮"
+      }
+    ],
+    "walkHabit": [
+      {
+        "weekday": 0,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 1,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 2,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 3,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 4,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 5,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 6,
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "weekday": 0,
+        "start": "19:00",
+        "end": "19:20"
+      },
+      {
+        "weekday": 1,
+        "start": "19:00",
+        "end": "19:20"
+      },
+      {
+        "weekday": 2,
+        "start": "19:00",
+        "end": "19:20"
+      },
+      {
+        "weekday": 3,
+        "start": "19:00",
+        "end": "19:20"
+      },
+      {
+        "weekday": 4,
+        "start": "19:00",
+        "end": "19:20"
+      },
+      {
+        "weekday": 5,
+        "start": "19:00",
+        "end": "19:20"
+      },
+      {
+        "weekday": 6,
+        "start": "19:00",
+        "end": "19:20"
+      }
+    ],
+    "healthDocs": {
+      "vaccine": "self_reported",
+      "chip": "self_reported"
+    },
+    "assessment": {
+      "status": "pending",
+      "notes": "第 1 天登錄，待評估"
+    },
+    "weeklyCap": 3,
+    "sessionMaxMinutes": 30
+  },
+  {
+    "id": "D-002",
+    "name": "小黑",
+    "species": "dog",
+    "ageYears": 9,
+    "weightKg": 12,
+    "ownerId": "O-002",
+    "energy": "low",
+    "temperamentText": "9 歲老犬，步調慢，喜歡慢慢走、喜歡被摸頭，對人溫和",
+    "constraints": [
+      {
+        "code": "slow_pace_only",
+        "sourceQuote": "年紀大了走不快"
+      }
+    ],
+    "walkHabit": [
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "15:30"
+      },
+      {
+        "weekday": 6,
+        "start": "14:30",
+        "end": "15:30"
+      },
+      {
+        "weekday": 0,
+        "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "weekday": 2,
+        "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "weekday": 3,
+        "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "healthDocs": {
+      "vaccine": "verified",
+      "chip": "verified"
+    },
+    "assessment": {
+      "status": "passed",
+      "validUntilDay": 200,
+      "notes": "適合長者陪伴，飼主同行"
+    },
+    "weeklyCap": 3,
+    "sessionMaxMinutes": 30
+  },
+  {
+    "id": "D-032",
+    "name": "豆豆",
+    "species": "dog",
+    "ageYears": 3,
+    "weightKg": 8,
+    "ownerId": "O-032",
+    "energy": "high",
+    "temperamentText": "活潑，喜歡跑跳",
+    "constraints": [],
+    "walkHabit": [
+      {
+        "weekday": 0,
+        "start": "14:00",
+        "end": "15:00"
+      },
+      {
+        "weekday": 1,
+        "start": "14:00",
+        "end": "15:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "15:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:00",
+        "end": "15:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "15:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:00",
+        "end": "15:00"
+      },
+      {
+        "weekday": 6,
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ],
+    "healthDocs": {
+      "vaccine": "verified",
+      "chip": "verified"
+    },
+    "assessment": {
+      "status": "passed",
+      "validUntilDay": 200,
+      "notes": ""
+    },
+    "weeklyCap": 3,
+    "sessionMaxMinutes": 60
+  }
+]

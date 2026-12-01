@@ -1,0 +1,53 @@
+[
+  {
+    "id": "O-001",
+    "name": "陳先生",
+    "age": 35,
+    "villageId": "V-01",
+    "pos": {
+      "x": 0,
+      "y": 0
+    },
+    "petIds": [
+      "D-001"
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    }
+  },
+  {
+    "id": "O-002",
+    "name": "李小姐",
+    "age": 41,
+    "villageId": "V-01",
+    "pos": {
+      "x": -350,
+      "y": 150
+    },
+    "petIds": [
+      "D-002"
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    }
+  },
+  {
+    "id": "O-032",
+    "name": "周小姐",
+    "age": 38,
+    "villageId": "V-01",
+    "pos": {
+      "x": 600,
+      "y": -300
+    },
+    "petIds": [
+      "D-032"
+    ],
+    "consent": {
+      "signed": true,
+      "identityVerified": true
+    }
+  }
+]

@@ -1,0 +1,36 @@
+---
+description: 村里毛孩陪伴計畫 Demo 的專案規則（技術選型、語言、資料夾慣例）
+globs:
+alwaysApply: true
+---
+
+# 專案背景
+- 這是競賽用的 Demo 原型，不是正式產品。目標是在 5 分鐘內，穩定地演完 `docs/06_Demo情境與控制台.md` 的情境。
+- 規格以 `docs/` 為準。規格沒寫到的地方，先問，不要自行擴充功能。
+- 所有資料都是虛構的，來源只有 `seed/`。不得加入真實人名、地址、電話或照片。
+
+# 技術選型（不要更換）
+- 前端：React 19 + TypeScript + Vite + Tailwind CSS v4。
+- 後端：Vercel Serverless Functions，放在 `/api`，只做三件事：呼叫 LLM、呼叫文字嵌入（embedding）、呼叫語音轉文字（STT）。API key 只存在伺服器端環境變數。
+- 狀態：前端以 Zustand 管理，持久化到 localStorage；提供「重置 Demo」把狀態還原為 `seed/`。
+- 不使用資料庫。
+- 驗證：所有 LLM 回傳的 JSON 都要用 zod 檢查，檢查失敗就走固定範本。
+- 測試：Vitest。`docs/07_測試情境.md` 的 T01–T15 都要有對應測試。
+
+# 資料夾慣例
+- `src/domain/`：型別與純函式規則（gate、ranking、levels、points、anomalies）。這一層不得呼叫任何 API。
+- `src/ai/`：模組 A、B、C 的呼叫、zod schema、guards、fallback 範本。
+- `src/demo/`：情境播放器、錄製與回放。
+- `src/ui/`：聊天畫面、後台、控制台元件。
+- `prompts/`：系統提示詞，以檔案讀入，不要寫死在程式碼裡。
+
+# 語言與文字
+- 介面與所有使用者看到的文字一律使用繁體中文（台灣用字），不得出現簡體字。
+- 程式碼識別字、註解可用英文。
+- 介面字型：`font-family: Arial, "DFKai-SB", "BiauKai", "標楷體", serif;`（英數 Arial、中文標楷體）。
+- 長者介面的字級不小於 18px，按鈕高度不小於 48px。
+
+# 寫程式的方式
+- 每完成一個步驟，就跑 `npm run test` 和 `npm run build`，兩者都通過才算完成。
+- 改動規則引擎時，同步更新 `docs/04_規則引擎.md`。
+- 不要為了讓測試通過而修改測試的預期結果；預期結果有疑問時先停下來問。

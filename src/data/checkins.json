@@ -1,0 +1,117 @@
+[
+  {
+    "id": "C-007",
+    "ownerId": "O-001",
+    "day": 7,
+    "strainScore": 2,
+    "messageText": "2 吧，還可以。最近在準備嬰兒房比較忙。",
+    "signals": [],
+    "lifeEvents": [
+      {
+        "type": "newborn",
+        "status": "upcoming",
+        "sourceQuote": "準備嬰兒房"
+      }
+    ]
+  },
+  {
+    "id": "C-014",
+    "ownerId": "O-001",
+    "day": 14,
+    "strainScore": 2,
+    "messageText": "2，還好。預產期快到了。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-021",
+    "ownerId": "O-001",
+    "day": 21,
+    "strainScore": 5,
+    "messageText": "5。寶寶晚上一直哭，毛毛也跟著叫，樓下鄰居已經來敲門抱怨兩次了。我一個禮拜沒好好帶牠散步，老婆也很累。說真的，我不知道還能撐多久。",
+    "signals": [
+      {
+        "type": "care_interruption",
+        "quote": "一個禮拜沒好好帶牠散步"
+      },
+      {
+        "type": "neighbor_conflict",
+        "quote": "樓下鄰居已經來敲門抱怨兩次了"
+      },
+      {
+        "type": "willingness_drop",
+        "quote": "我不知道還能撐多久"
+      }
+    ],
+    "lifeEvents": [
+      {
+        "type": "newborn",
+        "status": "occurred",
+        "sourceQuote": "寶寶晚上一直哭"
+      }
+    ]
+  },
+  {
+    "id": "C-025",
+    "ownerId": "O-001",
+    "day": 25,
+    "strainScore": 3,
+    "messageText": "3，伯伯幫忙之後輕鬆一點了。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-032",
+    "ownerId": "O-001",
+    "day": 32,
+    "strainScore": 2,
+    "messageText": "2，寶寶比較會睡了。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-039",
+    "ownerId": "O-001",
+    "day": 39,
+    "strainScore": 2,
+    "messageText": "2。毛毛今天回家一直睡，可能比較累。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-053",
+    "ownerId": "O-001",
+    "day": 53,
+    "strainScore": 2,
+    "messageText": "2，都還不錯。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-067",
+    "ownerId": "O-001",
+    "day": 67,
+    "strainScore": 2,
+    "messageText": "2。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-081",
+    "ownerId": "O-001",
+    "day": 81,
+    "strainScore": 2,
+    "messageText": "2，晚上比較少叫了。",
+    "signals": [],
+    "lifeEvents": []
+  },
+  {
+    "id": "C-088",
+    "ownerId": "O-001",
+    "day": 88,
+    "strainScore": 2,
+    "messageText": "2，都很好。",
+    "signals": [],
+    "lifeEvents": []
+  }
+]

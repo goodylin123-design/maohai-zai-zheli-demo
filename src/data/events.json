@@ -1,0 +1,210 @@
+[
+  {
+    "day": 1,
+    "kind": "owner_onboarded",
+    "ref": "O-001",
+    "note": "情境 d1 的結果；跳到第 2 天以後時套用"
+  },
+  {
+    "day": 1,
+    "kind": "pet_registered",
+    "ref": "D-001"
+  },
+  {
+    "day": 6,
+    "kind": "assessment_passed",
+    "ref": "D-001",
+    "data": {
+      "validUntilDay": 186,
+      "notes": "可參與陪伴，需避開同時段其他犬隻"
+    }
+  },
+  {
+    "day": 6,
+    "kind": "health_docs_verified",
+    "ref": "D-001"
+  },
+  {
+    "day": 7,
+    "kind": "care_checkin",
+    "ref": "C-007"
+  },
+  {
+    "day": 14,
+    "kind": "care_checkin",
+    "ref": "C-014"
+  },
+  {
+    "day": 21,
+    "kind": "care_checkin",
+    "ref": "C-021"
+  },
+  {
+    "day": 22,
+    "kind": "resident_registered",
+    "ref": "R-001"
+  },
+  {
+    "day": 22,
+    "kind": "match_accepted",
+    "ref": "D-001:R-001",
+    "data": {
+      "firstMeetingDay": 25
+    }
+  },
+  {
+    "day": 25,
+    "kind": "care_checkin",
+    "ref": "C-025"
+  },
+  {
+    "day": 25,
+    "kind": "session",
+    "ref": "S-001"
+  },
+  {
+    "day": 28,
+    "kind": "session",
+    "ref": "S-002"
+  },
+  {
+    "day": 32,
+    "kind": "care_checkin",
+    "ref": "C-032"
+  },
+  {
+    "day": 32,
+    "kind": "session",
+    "ref": "S-003"
+  },
+  {
+    "day": 35,
+    "kind": "session",
+    "ref": "S-004"
+  },
+  {
+    "day": 37,
+    "kind": "session",
+    "ref": "S-005"
+  },
+  {
+    "day": 39,
+    "kind": "care_checkin",
+    "ref": "C-039"
+  },
+  {
+    "day": 39,
+    "kind": "session",
+    "ref": "S-006"
+  },
+  {
+    "day": 40,
+    "kind": "session",
+    "ref": "S-901"
+  },
+  {
+    "day": 40,
+    "kind": "session",
+    "ref": "S-902"
+  },
+  {
+    "day": 42,
+    "kind": "session",
+    "ref": "S-007"
+  },
+  {
+    "day": 44,
+    "kind": "session",
+    "ref": "S-008"
+  },
+  {
+    "day": 46,
+    "kind": "session",
+    "ref": "S-009"
+  },
+  {
+    "day": 49,
+    "kind": "session",
+    "ref": "S-010"
+  },
+  {
+    "day": 51,
+    "kind": "session",
+    "ref": "S-011"
+  },
+  {
+    "day": 53,
+    "kind": "care_checkin",
+    "ref": "C-053"
+  },
+  {
+    "day": 53,
+    "kind": "session",
+    "ref": "S-012"
+  },
+  {
+    "day": 63,
+    "kind": "session",
+    "ref": "S-013"
+  },
+  {
+    "day": 65,
+    "kind": "session",
+    "ref": "S-014"
+  },
+  {
+    "day": 67,
+    "kind": "care_checkin",
+    "ref": "C-067"
+  },
+  {
+    "day": 67,
+    "kind": "session",
+    "ref": "S-015"
+  },
+  {
+    "day": 70,
+    "kind": "session",
+    "ref": "S-016"
+  },
+  {
+    "day": 72,
+    "kind": "session",
+    "ref": "S-017"
+  },
+  {
+    "day": 74,
+    "kind": "session",
+    "ref": "S-018"
+  },
+  {
+    "day": 77,
+    "kind": "session",
+    "ref": "S-019"
+  },
+  {
+    "day": 79,
+    "kind": "session",
+    "ref": "S-020"
+  },
+  {
+    "day": 81,
+    "kind": "care_checkin",
+    "ref": "C-081"
+  },
+  {
+    "day": 81,
+    "kind": "session",
+    "ref": "S-021"
+  },
+  {
+    "day": 84,
+    "kind": "session",
+    "ref": "S-022"
+  },
+  {
+    "day": 88,
+    "kind": "care_checkin",
+    "ref": "C-088"
+  }
+]

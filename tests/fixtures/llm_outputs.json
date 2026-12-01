@@ -1,0 +1,193 @@
+{
+  "C1_d21": {
+    "strainScore": 5,
+    "signals": [
+      {
+        "type": "care_interruption",
+        "quote": "一個禮拜沒好好帶牠散步"
+      },
+      {
+        "type": "neighbor_conflict",
+        "quote": "樓下鄰居已經來敲門抱怨兩次了"
+      },
+      {
+        "type": "willingness_drop",
+        "quote": "我不知道還能撐多久"
+      }
+    ],
+    "lifeEvents": [
+      {
+        "type": "newborn",
+        "status": "occurred",
+        "sourceQuote": "寶寶晚上一直哭"
+      }
+    ]
+  },
+  "C1_d7": {
+    "strainScore": 2,
+    "signals": [],
+    "lifeEvents": [
+      {
+        "type": "newborn",
+        "status": "upcoming",
+        "sourceQuote": "準備嬰兒房"
+      }
+    ]
+  },
+  "C1_relinquish": {
+    "strainScore": null,
+    "signals": [
+      {
+        "type": "relinquish_intent",
+        "quote": "我想把狗送人"
+      }
+    ],
+    "lifeEvents": []
+  },
+  "C1_symptom": {
+    "strainScore": null,
+    "signals": [
+      {
+        "type": "health_symptom",
+        "quote": "一直吐、不吃東西"
+      }
+    ],
+    "lifeEvents": []
+  },
+  "A_d1_final": {
+    "role": "owner",
+    "pet": {
+      "name": "毛毛",
+      "species": "dog",
+      "ageYears": 4,
+      "weightKg": 15,
+      "energy": "medium",
+      "temperament": [
+        "親人"
+      ],
+      "constraints": [
+        {
+          "code": "avoid_other_dogs",
+          "sourceQuote": "遇到別的狗會很興奮、會暴衝"
+        },
+        {
+          "code": "no_carrying",
+          "sourceQuote": "不喜歡被抱"
+        },
+        {
+          "code": "noise_sensitive",
+          "sourceQuote": "很怕打雷跟鞭炮"
+        }
+      ],
+      "walkHabit": "每天早晚各 20 分鐘"
+    },
+    "resident": null,
+    "healthDocs": {
+      "vaccine": "self_reported",
+      "chip": "self_reported"
+    },
+    "needs": [
+      "walk_help"
+    ],
+    "lifeEvents": [
+      {
+        "type": "newborn",
+        "status": "upcoming",
+        "sourceQuote": "我老婆下個月生"
+      }
+    ],
+    "missingFields": [],
+    "followUpQuestion": null,
+    "flags": []
+  },
+  "A_d22_first": {
+    "role": "resident",
+    "pet": null,
+    "resident": {
+      "age": 72,
+      "mobility": "slow",
+      "allergies": null,
+      "fears": [],
+      "experienceText": "以前養過狗，養了十幾年",
+      "preferenceText": "看看能不能幫人家遛狗，有個伴也好",
+      "availabilityText": "每天早上"
+    },
+    "healthDocs": null,
+    "needs": [],
+    "lifeEvents": [],
+    "missingFields": [
+      "allergies",
+      "availability"
+    ],
+    "followUpQuestion": "王伯伯好，謝謝您。再問兩件事：您對狗毛會不會過敏？早上大概幾點方便？",
+    "flags": []
+  },
+  "A_t01_no_vaccine": {
+    "role": "owner",
+    "pet": {
+      "name": "球球",
+      "species": "dog",
+      "ageYears": 2,
+      "weightKg": 6,
+      "energy": "high",
+      "temperament": [
+        "活潑"
+      ],
+      "constraints": [],
+      "walkHabit": null
+    },
+    "resident": null,
+    "healthDocs": {
+      "vaccine": "unknown",
+      "chip": "self_reported"
+    },
+    "needs": [
+      "walk_help"
+    ],
+    "lifeEvents": [],
+    "missingFields": [
+      "vaccine"
+    ],
+    "followUpQuestion": "球球的疫苗都在有效期內嗎？",
+    "flags": []
+  },
+  "B_d22": {
+    "reasons": [
+      {
+        "text": "住處離你家步行約 4 分鐘。",
+        "factKeys": [
+          "walk_minutes"
+        ]
+      },
+      {
+        "text": "早上 7 點到 8 點有空，和毛毛平常散步的時間一樣。",
+        "factKeys": [
+          "resident_available",
+          "pet_walk_time"
+        ]
+      },
+      {
+        "text": "養過狗十多年。",
+        "factKeys": [
+          "resident_experience"
+        ]
+      }
+    ],
+    "cautions": [
+      {
+        "text": "王伯伯偏好慢步調，建議每次 20 分鐘、走平路。",
+        "factKeys": [
+          "resident_mobility",
+          "pet_energy"
+        ]
+      },
+      {
+        "text": "毛毛遇到其他狗會暴衝，建議使用胸背帶，避開公園狗多的時段。",
+        "factKeys": [
+          "pet_constraint_avoid_other_dogs"
+        ]
+      }
+    ],
+    "pending": []
+  }
+}
