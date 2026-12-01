@@ -8,6 +8,8 @@ import { DAY_TITLE, DAYS, PERSONAS, STEPS, VERSIONS, type PersonaId, type Step }
 import { AdminPanel } from './ui/AdminPanel'
 import { Phone, type Msg } from './ui/Phone'
 
+type Pane = 'script' | 'phone' | 'admin'
+
 type State = {
   version: string
   playlist: Step[]
@@ -17,6 +19,7 @@ type State = {
   chats: Record<PersonaId, Msg[]>
   persona: PersonaId
   tab: Tab
+  pane: Pane
   toast?: { text: string; n: number }
   typing: PersonaId | null
   busy: boolean
@@ -28,6 +31,7 @@ type Action =
   | { type: 'version'; v: string }
   | { type: 'persona'; p: PersonaId }
   | { type: 'tab'; t: Tab }
+  | { type: 'pane'; p: Pane }
   | { type: 'msg'; to: PersonaId; msg: Omit<Msg, 'id'> }
   | { type: 'open'; step: Step }
   | { type: 'enterDay'; day: number }
@@ -61,6 +65,7 @@ function init(version = 'full', day?: number): State {
     chats: emptyChats(),
     persona: first && first.persona !== 'admin' ? first.persona : 'O-001',
     tab: 'overview',
+    pane: 'script',
     typing: null,
     busy: false,
     live: false,
@@ -70,13 +75,15 @@ function init(version = 'full', day?: number): State {
 function reducer(s: State, a: Action): State {
   switch (a.type) {
     case 'jump':
-      return { ...init(s.version, a.day), live: s.live }
+      return { ...init(s.version, a.day), live: s.live, pane: s.pane }
     case 'version':
-      return { ...init(a.v), live: s.live }
+      return { ...init(a.v), live: s.live, pane: s.pane }
     case 'persona':
       return { ...s, persona: a.p }
     case 'tab':
       return { ...s, tab: a.t }
+    case 'pane':
+      return { ...s, pane: a.p }
     case 'msg': {
       const list = s.chats[a.to]
       const last = list[list.length - 1]
@@ -132,6 +139,7 @@ export default function App() {
     try {
       const shown: PersonaId = step.persona === 'admin' ? (step.targetPersona ?? st.persona) : step.persona
       dispatch({ type: 'persona', p: shown })
+      dispatch({ type: 'pane', p: step.inputType === 'action' || step.persona === 'admin' ? 'admin' : 'phone' })
       // 換到新的一天：先切換狀態，有開場訊息就送出，等下一次按鍵
       if (st.world.day !== step.day) {
         dispatch({ type: 'enterDay', day: step.day })
@@ -215,9 +223,18 @@ export default function App() {
   const daySteps = s.playlist.filter((x) => x.day === dayNow)
   const toNextDay = !!step && step.day !== dayNow
   const visiblePersonas = (Object.keys(PERSONAS) as PersonaId[]).filter((p) => p !== 'admin')
+  const nextLabel = !step
+    ? '這個版本播完了'
+    : toNextDay
+      ? `前往第 ${step.day} 天：${DAY_TITLE[step.day]} →`
+      : step.botOpener && !s.opened[step.id]
+        ? '開始這一段 →'
+        : step.inputType === 'action'
+          ? `按下「${step.input}」→`
+          : '播放下一句 →'
 
   return (
-    <div className="app">
+    <div className="app" data-pane={s.pane}>
       <header className="top">
         <div className="brand">
           <span>
@@ -242,7 +259,8 @@ export default function App() {
           </select>
           <label className={`mode ${liveEndpoint() ? '' : 'off'}`} title={liveEndpoint() ? '' : '尚未設定語言模型端點，使用預寫回覆'}>
             <input type="checkbox" checked={s.live} disabled={!liveEndpoint()} onChange={(e) => dispatch({ type: 'live', on: e.target.checked })} />
-            {provider.name}
+            <span className="mode-long">{provider.name}</span>
+            <span className="mode-short">{s.live ? '即時' : '回放'}</span>
           </label>
         </div>
       </header>
@@ -264,7 +282,7 @@ export default function App() {
             })}
           </ol>
           <button className="next" onClick={next} disabled={s.busy || !step}>
-            {!step ? '這個版本播完了' : toNextDay ? `前往第 ${step.day} 天：${DAY_TITLE[step.day]} →` : step.botOpener && !s.opened[step.id] ? '開始這一段 →' : step.inputType === 'action' ? `按下「${step.input}」→` : '播放下一句 →'}
+            {nextLabel}
           </button>
           <p className="hint">鍵盤：→ 或空白鍵播放；1–9、0 跳到各天；R 從頭開始。也可以在手機畫面直接打字，試試系統怎麼回應。</p>
           {daySteps.length === 0 && <p className="muted">這個版本沒有第 {dayNow} 天的段落。</p>}
@@ -292,6 +310,22 @@ export default function App() {
           {s.toast.text}
         </div>
       )}
+      <div className="dock">
+        <button className="next" onClick={next} disabled={s.busy || !step}>
+          {nextLabel}
+        </button>
+        <nav className="mnav" aria-label="切換畫面">
+          <button className={s.pane === 'script' ? 'on' : ''} onClick={() => dispatch({ type: 'pane', p: 'script' })}>
+            腳本
+          </button>
+          <button className={s.pane === 'phone' ? 'on' : ''} onClick={() => dispatch({ type: 'pane', p: 'phone' })}>
+            對話
+          </button>
+          <button className={s.pane === 'admin' ? 'on' : ''} onClick={() => dispatch({ type: 'pane', p: 'admin' })}>
+            後台
+          </button>
+        </nav>
+      </div>
       <footer className="foot">人物與資料皆為虛構｜等級與安全判斷由規則決定，AI 只負責理解口語與撰寫說明｜回覆不取代獸醫師的診斷與建議</footer>
     </div>
   )

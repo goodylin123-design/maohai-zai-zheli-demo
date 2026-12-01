@@ -27,8 +27,9 @@ header.top { display: flex; align-items: center; gap: 18px; padding: 10px 20px; 
 .days button.on { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 700; }
 .ctl { display: flex; gap: 12px; align-items: center; }
 .ctl select { padding: 6px 8px; border: 2px solid var(--line); border-radius: 8px; background: #fff; }
-.mode { font-size: 14px; color: var(--sub); display: flex; gap: 4px; align-items: center; }
+.mode { font-size: 14px; color: var(--sub); display: flex; gap: 4px; align-items: center; white-space: nowrap; }
 .mode.off { opacity: 0.75; }
+.mode-short { display: none; }
 
 /* 三欄 */
 .grid { flex: 1; display: grid; grid-template-columns: 330px 420px 1fr; gap: 18px; padding: 16px 20px; min-height: 0; }
@@ -91,7 +92,7 @@ header.top { display: flex; align-items: center; gap: 18px; padding: 10px 20px; 
 .atabs { display: flex; gap: 4px; padding: 0 14px; border-bottom: 2px solid var(--line); flex-wrap: wrap; }
 .atabs button { background: none; border: 0; padding: 8px 12px; cursor: pointer; color: var(--sub); border-bottom: 4px solid transparent; margin-bottom: -2px; }
 .atabs button.on { color: var(--brand); border-bottom-color: var(--brand); font-weight: 700; }
-.abody { padding: 16px 18px; overflow: auto; flex: 1; animation: fade 0.3s ease-out; }
+.abody { padding: 16px 18px; overflow: auto; flex: 1; min-height: 0; animation: fade 0.3s ease-out; }
 .abody h4 { margin: 16px 0 8px; font-size: 18px; }
 .abody h4:first-child { margin-top: 0; }
 .muted { color: var(--mute); font-size: 14.5px; line-height: 1.5; }
@@ -182,7 +183,70 @@ td.tired { color: #b42318; font-weight: 700; }
 @keyframes flash { from { background: #ffe1cc; } }
 @keyframes toast { 0% { opacity: 0; transform: translate(-50%, 10px); } 10%, 85% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; } }
 
+.dock { display: none; }
+
 @media (max-width: 1180px) {
+  html, body, #root { height: auto; min-height: 100%; }
+  .app { height: auto; min-height: 100%; }
   .grid { grid-template-columns: 1fr; }
-  .phone { min-height: 560px; }
+  .phone { min-height: 640px; }
+  .admin { min-height: 520px; }
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .cards2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  html, body, #root { height: 100%; }
+  .app { height: 100dvh; min-height: 0; overflow: hidden; }
+  header.top { gap: 8px; padding: 8px 12px 6px; flex-wrap: wrap; }
+  .brand { font-size: 22px; flex: 1; min-width: 0; }
+  .brand small { display: none; }
+  .days { order: 3; flex: none; width: 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
+  .days button { flex: 0 0 auto; min-height: 40px; }
+  .ctl { order: 2; gap: 8px; }
+  .ctl select { max-width: 42vw; }
+  .mode-long { display: none; }
+  .mode-short { display: inline; }
+  .grid { padding: 8px 10px 0; min-height: 0; overflow: hidden; grid-template-rows: minmax(0, 1fr); }
+  .script, .phonecol, .admincol { display: none; min-height: 0; overflow: hidden; }
+  .app[data-pane="script"] .script,
+  .app[data-pane="phone"] .phonecol,
+  .app[data-pane="admin"] .admincol { display: flex; }
+  .script { padding: 12px; }
+  .script h2 { font-size: 22px; }
+  .script .next, .script .hint { display: none; }
+  .phonecol, .phone, .admincol, .admin { flex: 1; min-height: 0; }
+  .ptabs { flex-wrap: nowrap; overflow-x: auto; }
+  .ptabs button { flex: 0 0 auto; min-height: 44px; }
+  .phone { border-width: 0; border-radius: 16px; min-height: 0; }
+  .inputbar button { min-height: 44px; }
+  .atitle { padding: 10px 12px 4px; flex-direction: column; align-items: flex-start; gap: 2px; }
+  .atitle b { font-size: 18px; white-space: nowrap; }
+  .atitle span { font-size: 13px; }
+  .atabs { flex-wrap: nowrap; overflow-x: auto; padding: 0 8px; }
+  .atabs button { flex: 0 0 auto; min-height: 44px; }
+  .abody { padding: 12px; }
+  .bar { grid-template-columns: 72px 1fr 36px; font-size: 13px; }
+  table.kv th { width: auto; white-space: nowrap; }
+  table.list { display: block; overflow-x: auto; }
+  .foot { display: none; }
+  .toast { top: auto; bottom: 128px; max-width: calc(100% - 24px); text-align: center; }
+  .dock {
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    border-top: 2px solid var(--line);
+    padding-bottom: env(safe-area-inset-bottom);
+    z-index: 4;
+  }
+  .dock .next { margin: 8px 10px 0; min-height: 48px; }
+  .mnav { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .mnav button {
+    min-height: 48px;
+    border: 0;
+    background: none;
+    color: var(--sub);
+    cursor: pointer;
+  }
+  .mnav button.on { color: var(--brand); font-weight: 700; }
 }
